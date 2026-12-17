@@ -1,0 +1,10 @@
+Project Title: Solar-Powered Microclimate Weather Station
+
+Abstract
+Accurate hyperlocal weather telemetry helps small farms schedule irrigation and protect crops from sudden humidity spikes. This project designs a standalone solar-powered weather station that logs ambient temperature, barometric pressure, relative humidity, and rainfall volume at fifteen-minute intervals.
+
+Implementation
+A BME280 environmental sensor and a tipping-bucket rain gauge interface with a low-power STM32 controller. Between measurements, the firmware enters deep sleep mode to extend lithium battery life across cloudy weeks. Telemetry packets are transmitted over LoRaWAN to a base receiver located two kilometers away and plotted as daily trend charts.
+
+Conclusion
+Continuous thirty-day deployment confirmed stable solar recharging and consistent sensor calibration against meteorological reference stations.

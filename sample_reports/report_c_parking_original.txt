@@ -1,0 +1,10 @@
+Project Title: IoT-Based Vehicle Slot Reservation for Urban Lots
+
+Abstract
+Urban commuters spend considerable time circling multi-level garages looking for vacant bays. Our application combines infrared proximity modules with a cloud messaging broker to publish free space counts to a mobile app. Drivers can reserve a bay ten minutes ahead of arrival using a QR code generated at checkout.
+
+Methodology
+A Raspberry Pi gateway polls sensor readings every two seconds via MQTT and filters out brief pedestrian movement using a sliding window average. When a driver scans their reservation code at the boom barrier, the gate controller verifies the booking token and unlocks entry. Billing is calculated automatically from entry and exit timestamps.
+
+Results
+Field trials demonstrated reliable barrier authentication and smoother traffic flow during morning rush hours. Future enhancements include license plate recognition and automated EV charger allocation.
